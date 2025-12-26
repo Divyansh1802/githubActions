@@ -13,7 +13,7 @@ jobs:
       - name: Run commands in Bash
         shell: bash
         run: |
-          echo "🎉 Triggered by ${{ github.event_name }}"
-          echo "🐧 Runner OS: ${{ runner.os }}"
-          echo "🔎 Branch: ${{ github.ref }}"
+          echo "🎉 ... Triggered by ${{ github.event_name }}"
+          echo "🐧 ... Runner OS: ${{ runner.os }}"
+          echo "🔎 ... Branch: ${{ github.ref }}"
           ls
